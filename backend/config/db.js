@@ -1,11 +1,11 @@
 /*
-    Database connection utility
-    ----------------------------
-    Responsibility:
-    - Establish a connection to MongoDB
-    - Fail fast if connection is not possible
-    - Export a reusable function for server startup
- */
+   Database connection utility
+   ----------------------------
+   Responsibility:
+   - Establish a connection to MongoDB
+   - Fail fast if connection is not possible
+   - Export a reusable function for server startup
+*/
 
 /* =========================
    Import dependencies
