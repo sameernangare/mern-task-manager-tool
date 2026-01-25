@@ -26,11 +26,10 @@ const UserSchema = new mongoose.Schema({
 UserSchema.pre("save", async function (next) {
   // Only hash if password was modified (or new)
   if (!this.isModified("password")) {
-    return next();
+    return;
   }
 
   this.password = await bcrypt.hash(this.password, 10);
-  next();
 });
 
 const User = mongoose.models.User || mongoose.model("User", UserSchema);
