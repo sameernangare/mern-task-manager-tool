@@ -4,6 +4,7 @@ import express from "express";
 import cors from "cors";
 import { connectDB } from "./config/db.js";
 import userRouter from "./routes/userRoutes.js";
+import taskRouter from "./routes/taskRoutes.js";
 
 const app = express();
 const PORT = process.env.PORT || 4000;
@@ -20,6 +21,7 @@ app.get("/", (req, res) => {
 
 // Routes
 app.use("/api/users", userRouter);
+app.use("/api/tasks", taskRouter);
 
 // Start server after DB connection
 const startServer = async () => {
